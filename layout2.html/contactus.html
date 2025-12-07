@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+   * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        body {
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        .container {
+            max-width: 1200px;
+            margin: auto;
+        }
+        .header {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        .header input {
+            flex: 1;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .header button {
+            padding: 10px 20px;
+            background-color: #d9534f;
+            color: black;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+          .header .filter-btn, .header .view-btn {
+            padding: 10px;
+            background-color: #fff;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+     .content {
+            display: flex;
+            gap: 20px;
+            border: 1px solid black;
+            width: 100%;
+            box-shadow: #ccc;
+            flex-direction: row;
+        }
+        .sidebar {
+            flex: 1;
+            background: #e0d8d8;
+            padding: 20px;
+            border-radius: 4px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .appointment{
+            border: 2px solid black;
+            width: 300px;
+        }
+            .mainone {
+            flex: 2;
+            display: flex;
+            flex-direction: row;
+        }
+        .mapone{
+            flex-grow: 1;
+        }
+        .cardone {
+            flex-direction: column;
+            background: #fff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 4px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .cardone h3 {
+            margin-bottom: 10px;
+        }
+        .cardone .address {
+            font-size: 14px;
+            color: black;
+            margin-bottom: 10px;
+        }
+        .cardone .buttons {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+        .cardone .buttons button {
+            padding: 8px 12px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .cardone .buttons .blood {
+            background: #d9534f;
+            color: white;
+        }
+ .cardone .buttons .organ {
+            background: #f0ad4e;
+            color: white;
+        }
+        .cardone .action {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .cardone .action select {
+            padding: 5px;
+        }
+        .cardone .action .login {
+            padding: 8px 12px;
+            background: #d9534f;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+
+          .maintwo {
+            flex: 2;
+            display: flex;
+        }
+        .maptwo{
+            flex-grow: 1;
+        }
+        .cardtwo {
+            flex-grow: 1;
+            background: #fff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 4px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .cardtwo h3 {
+            margin-bottom: 10px;
+        }
+        .cardtwo .address {
+            font-size: 14px;
+            color: black;
+            margin-bottom: 10px;
+        }
+        .cardtwo .buttons {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+        .cardtwo .buttons button {
+            padding: 8px 12px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .cardtwo .buttons .blood {
+            background: #d9534f;
+            color: white;
+        }
+ .cardtwo .buttons .organ {
+            background: #f0ad4e;
+            color: white;
+        }
+        .cardtwo .action {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .cardtwo .action select {
+            padding: 5px;
+        }
+        .cardtwo .action .login {
+            padding: 8px 12px;
+            background: #d9534f;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+  .contact {
+            margin-top: 20px;
+            font-size: 14px;
+            color: #333;
+        }
+        .contact h4 {
+            margin-bottom: 10px;
+        }
+
+        /* Media Queries */
+        @media (max-width: 768px) {
+            .content {
+                flex-direction: column;
+            }
+            .header {
+                flex-wrap: wrap;
+            }
+            .header button, .header .filter-btn, .header .view-btn {
+                flex: 1;
+            }
+        }
+
+</style>
+<body>
+     <div class="container">
+        <h1>Location</h1>
+        <div class="header">
+            <input type="text" placeholder="New Zealand, Wellington Region, 87">
+            <button>Find</button>
+            <button class="filter-btn">Show Filters</button>
+            <button class="view-btn">List</button>
+            <button class="view-btn">Map</button>
+        </div>
+        <div class="content">
+
+            <div class="sidebar">
+                  <h3>Summery</h3>
+                  <div class="appointment">
+                <p>Appointment</p><br><hr><br>
+                <ul>
+                    <li>Location</li><br>
+                    <li>Date & Time</li><br>
+                    <li>Review your booking</li><br>
+                </ul>
+                </div>
+            </div>
+            <div class="mainone">
+                <img src="staticmap.png" alt="map" class="mapone">
+                <div class="cardone">
+                    <h3>WEL Mobile - Chennai</h3>
+                    <p class="address">Queen Street Chapel, 541 Queen Street, Levin, Chennai</p>
+                    <div class="buttons">
+                        <button class="blood">Blood</button>
+                        <button class="organ">Organ</button>
+                    </div>
+                    <div class="action">
+                        <select>
+                            <option>Wed, 25 May</option>
+                        </select>
+                        <button class="login"><a href="loginpage.html">Login</a></button>
+                    </div>
+                </div>
+            </div>
+            <div class="maintwo">
+                <img src="staticmap.png" class="maptwo">
+                    <div class="cardtwo">
+                    <h3>WEL Mobile - Delhi</h3>
+                    <p class="address">Queen Street Chapel, 541 Queen Street, Levin, Delhi</p>
+                    <div class="buttons">
+                        <button class="blood">Blood</button>
+                        <button class="organ">Organ</button>
+                    </div>
+                    <div class="action">
+                        <select>
+                            <option>Sat, 29 May</option>
+                        </select>
+                        <button class="login"><a href="loginpage.html">Login</a></button>
+                    </div>
+                </div>
+            </div>
+        </div><hr><br><br>
+        <div class="contact">
+            <h4>Contact Details</h4><br><hr><br>
+            <p>Center For Development of Advanced Computing<br>
+            C-56/1, Anusandhan Bhawan, Sector-62, Noida, Uttar Pardesh-201307<br>
+            9650816031<br>
+            eractkosh[at]cdac[dot]in</p>
+            <p>For Administrative queries<br>
+            Blood Cell, National Health Mission<br>
+            Ministry of Health & Family Welfare, New Delhi-110011</p>
+        </div>
+    </div>
+
+</body>
+</html>

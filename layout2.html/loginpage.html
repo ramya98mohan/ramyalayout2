@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+     * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background-color: #f9f9f9;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: row;
+      width: 800px;
+      background: white;
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .login-form {
+      flex: 1;
+      padding-right: 20px;
+    }
+
+    .login-form h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 24px;
+    }
+ .input-group {
+      margin-bottom: 20px;
+    }
+
+    .input-group label {
+      display: block;
+      font-size: 14px;
+      margin-bottom: 5px;
+    }
+
+    .input-group input {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    .forgot-password {
+      display: block;
+      text-align: right;
+      font-size: 12px;
+      color: #e74c3c;
+      text-decoration: none;
+      margin-bottom: 20px;
+    }
+
+ .btn {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      color: white;
+      font-weight: bold;
+    }
+
+    .login-btn {
+      background-color: #e74c3c;
+      margin-bottom: 15px;
+    }
+
+    .create-profile-btn {
+      background-color: #27ae60;
+    }
+
+    .info {
+      text-align: center;
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+ .image-section {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding-left: 20px;
+    }
+
+    .image-section img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    .image-section p {
+      margin-top: 15px;
+      font-size: 16px;
+      font-weight: bold;
+      color: #e74c3c;
+    }
+
+    /* Media Queries */
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        width: 90%;
+        padding: 20px;
+      }
+ .login-form {
+        padding-right: 0;
+      }
+
+      .image-section {
+        padding-left: 0;
+        margin-top: 30px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .login-form h1 {
+        font-size: 20px;
+      }
+
+      .btn {
+        font-size: 14px;
+        padding: 10px;
+      }
+    }
+
+</style>
+<body>
+     <div class="container">
+    <div class="login-form">
+      <h1>Login</h1>
+      <div class="input-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="">
+      </div>
+      <div class="input-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="">
+      </div>
+      <a href="#">Forgot Your Password</a>   <br>                                                 
+      <button class="btn login-btn">Login</button>
+      <p class="info">If You Do Not Have A Login Please Create A Donor Profile, Using The Button Below.</p>
+      <button class="btn create-profile-btn"><a href="donorprofile.html">  Create A Donor Profile</a> </button>
+    </div>
+    <div class="image-section">
+              <p>YOUR BLOOD SAVES LIVES</p>
+      <img src="heart img.jpg" alt="Anatomical heart with vegetables">
+
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #fff;
+}
+
+.container {
+    display: flex;
+    width: 90%;
+    max-width: 1200px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.form-section {
+    flex: 1;
+    padding: 40px;
+    background-color: #fff;
+}
+
+.form-section h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.form-section p {
+    font-size: 14px;
+    color: #555;
+}
+.info-text {
+    margin-bottom: 20px;
+    font-size: 12px;
+    color: #777;
+}
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+input[type="email"],
+input[type="password"],
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.verify-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #e53935;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+
+.create-profile-btn {
+    width: 100%;
+padding: 10px;
+    background-color: #e53935;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.image-section {
+    flex: 1;
+    background-color: #f9f9f9;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.image-section img {
+    max-width: 80%;
+    height: auto;
+}
+
+.slogan {
+    margin-top: 20px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #e53935;
+    text-align: center;
+}
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .image-section {
+        display: none; /* Hide image section on small screens */
+    }
+
+    .form-section {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .form-section h1 {
+        font-size: 20px;
+    }
+
+    .verify-btn,
+    .create-profile-btn {
+        font-size:12px;
+ }
+}
+</style>
+<body>
+     <div class="container">
+        <div class="form-section">
+            <h1>Donor Profile</h1>
+            <p>Please Enter Your Details</p>
+            <p class="info-text">The email and password used to create a donor profile for this app will also automatically become your website appointment login.</p>
+            
+            <form>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email">
+                <button type="button" class="verify-btn">Send Verification Code</button>
+
+                <label for="new-password">New Password</label>
+                <input type="password" id="new-password" name="new-password">
+
+                <label for="confirm-password">Confirm New Password</label>
+                <input type="password" id="confirm-password" name="confirm-password">
+
+                <label for="first-name">First Name</label>
+                <input type="text" id="first-name" name="first-name">
+
+                <label for="last-name">Last Name</label>
+                <input type="text" id="last-name" name="last-name">
+
+                <label for="dob">Date Of Birth (Dd/Mm/Yyyy)</label>
+                <input type="text" id="dob" name="dob">
+
+                <button type="submit" class="create-profile-btn">Create Profile</button>
+            </form>
+        </div>
+        <div class="image-section">
+             <p class="slogan">YOUR BLOOD SAVES LIVES</p>
+            <img src="heart img.jpg" alt="Anatomical heart with vegetables">
+           
+        </div>
+    </div>
+
+</body>
+</html>
